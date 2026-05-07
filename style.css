@@ -1,0 +1,140 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  
+  body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+  
+    background:
+      linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
+      url(https://static.wikia.nocookie.net/jujutsukaisen/images/8/87/Reino_da_Pris%C3%A3o_%28Anime%29.webp/revision/latest?cb=20250119221634&path-prefix=pt-br);
+  
+    background-size:cover;
+    background-position:center;
+    overflow:hidden;
+  }
+  
+  .card{
+    width:520px;
+    padding:32px;
+    border-radius:24px;
+  
+    background:rgba(20,20,20,0.45);
+  
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  
+    border:1px solid rgba(255,255,255,0.08);
+  
+    color:white;
+  
+    box-shadow:
+      0 8px 30px rgba(0,0,0,0.4);
+  }
+  
+  .titulo{
+    font-size:52px;
+    font-weight:800;
+    line-height:1;
+    margin-bottom:12px;
+    letter-spacing:1px;
+  }
+  
+  .subtitulo{
+    font-size:20px;
+    font-weight:600;
+    color:#f0f0f0;
+    margin-bottom:20px;
+  }
+  
+  .descricao{
+    color:#d8d8d8;
+    font-size:16px;
+    line-height:1.7;
+    margin-bottom:28px;
+  }
+  
+  .botao{
+    display:flex;
+    gap:16px;
+    margin-bottom:28px;
+  }
+  
+  .btn{
+    flex:1;
+    padding:14px 20px;
+    border:none;
+    border-radius:14px;
+  
+    color:white;
+    font-size:15px;
+    font-weight:700;
+  
+    cursor:pointer;
+    transition:0.3s;
+  }
+  
+  .btn:hover{
+    transform:translateY(-2px);
+    opacity:0.9;
+  }
+  
+  .rosa{
+    background:linear-gradient(90deg,#ff4d8d,#6a5cff);
+  }
+  
+  .verde{
+    background:linear-gradient(90deg,#1ed760,#1abc9c);
+  }
+  
+  .status{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:14px;
+  }
+  
+  .status-caixa{
+    background:rgba(255,255,255,0.08);
+    border-radius:18px;
+    padding:22px 16px;
+    text-align:center;
+  
+    border:1px solid rgba(255,255,255,0.05);
+  }
+  
+  .status-numero{
+    font-size:32px;
+    font-weight:800;
+    margin-bottom:8px;
+  }
+  
+  .status-texto{
+    color:#d7d7d7;
+    font-size:15px;
+  }
+  
+  @media(max-width:600px){
+  
+    .card{
+      width:92%;
+      padding:24px;
+    }
+  
+    .titulo{
+      font-size:38px;
+    }
+  
+    .botao{
+      flex-direction:column;
+    }
+  
+    .status{
+      grid-template-columns:1fr;
+    }
+  }
